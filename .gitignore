@@ -1,8 +1,17 @@
-venv/
 .env
+firebase-credentials.json
+firebase-service-account.json
+*.pem
+*.key
+
+# Python venv + caches
+venv/
+scrapervenv/
 __pycache__/
-*.log
-*.sqlite
+*.pyc
+
+# Local data
 *.db
+*.sqlite
+*.log
 processed_ids.json
-*.tmp
