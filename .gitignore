@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+*.log
+*.sqlite
+*.db
+processed_ids.json
+*.tmp
