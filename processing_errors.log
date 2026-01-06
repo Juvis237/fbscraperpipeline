@@ -1,0 +1,54 @@
+[2025-12-18T07:31:51.407527+00:00] ERROR processing post: TypeError("classify_post() got an unexpected keyword argument 'text'") | post_uid=33304843489128928
+[2025-12-18T07:31:51.413590+00:00] ERROR processing post: TypeError("classify_post() got an unexpected keyword argument 'text'") | post_uid=33305952139018063
+[2025-12-18T07:38:09.164542+00:00] ERROR processing post: RuntimeError('OPENROUTER_API_KEY is not set') | post_uid=33304843489128928
+[2025-12-18T07:38:09.168768+00:00] ERROR processing post: RuntimeError('OPENROUTER_API_KEY is not set') | post_uid=33305952139018063
+[2025-12-18T08:06:38.288487+00:00] ERROR processing post: ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='subleasa-juvis237.pythonanywhere.com', port=443): Read timed out. (read timeout=30)")) | post_uid=32822533477392766
+[2025-12-18T08:37:59.458818+00:00] ERROR processing post: JSONDecodeError('Invalid control character at: line 4 column 65 (char 111)') | post_uid=32822533477392766
+[2025-12-18T11:32:23.105837+00:00] CYCLE ERROR: JSONDecodeError('Extra data: line 11 column 3 (char 194)')
+[2025-12-18T11:36:00.712948+00:00] CYCLE ERROR: JSONDecodeError('Extra data: line 11 column 3 (char 194)')
+[2025-12-18T12:09:33.095341+00:00] ERROR processing post: JSONDecodeError('Expecting value: line 3 column 16 (char 41)') | post_uid=33304843489128928
+[2025-12-18T12:13:04.165271+00:00] ERROR processing post: JSONDecodeError('Expecting value: line 3 column 16 (char 41)') | post_uid=33287799317500012
+[2025-12-18T12:15:05.320349+00:00] ERROR processing post: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'openrouter.ai\', port=443): Max retries exceeded with url: /api/v1/chat/completions (Caused by NameResolutionError("HTTPSConnection(host=\'openrouter.ai\', port=443): Failed to resolve \'openrouter.ai\' ([Errno -2] Name or service not known)"))')) | post_uid=1975928796589338
+[2025-12-18T12:16:02.542513+00:00] ERROR processing post: JSONDecodeError('Expecting value: line 1 column 1 (char 0)') | post_uid=1975827686599449
+[2025-12-19T06:54:07.629285+00:00] ERROR processing post: JSONDecodeError('Expecting value: line 3 column 16 (char 41)') | post_uid=33304843489128928
+[2025-12-19T06:54:20.244977+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid02rGQFyH1EuW6u8ukpcwbnAMKs89BaUixVBDSjtqkBKDCrw9rJeAU5dgqmB' for key 'listings.idx_listings_fb_id'") | post_uid=1975928796589338
+[2025-12-19T06:54:26.708809+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid02HxaHouGBwRXeVG5dTkfTB59y7JfQqJ2uZK3BvU8ET72nFJ2M52ZgB8EG5' for key 'listings.idx_listings_fb_id'") | post_uid=32822533477392766
+[2025-12-19T06:54:38.615519+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry '100000473679091' for key 'listings.idx_listings_fb_id'") | post_uid=25132225769738295
+[2025-12-19T07:27:18.752344+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry '100002293921462' for key 'listings.idx_listings_fb_id'") | post_uid=33318820034397940
+[2025-12-19T07:27:25.704658+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid0JEjow7rzmaHeu3hYDHxdvR6QLKWTgUL9SrjPk1cVFYZ6KHX5Hm59YLhjT9' for key 'listings.idx_listings_fb_id'") | post_uid=890743906773580
+[2025-12-19T07:27:35.194030+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid031azUrUweLDBTGwKHmewT1T12sDmsdLc37zuqy4LDqHLw2BAgQR26FuJ3Y' for key 'listings.idx_listings_fb_id'") | post_uid=890709643443673
+[2025-12-19T07:28:54.831140+00:00] ERROR processing post: JSONDecodeError('Expecting value: line 3 column 16 (char 41)') | post_uid=32553661707613279
+[2025-12-19T07:29:02.647046+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry '100000473679091' for key 'listings.idx_listings_fb_id'") | post_uid=25132225769738295
+[2025-12-19T08:40:22.917901+00:00] ERROR processing post: InterfaceError(0, '') | post_uid=890943796753591
+[2025-12-19T09:02:43.595854+00:00] CYCLE ERROR: ApifyApiError('Monthly usage hard limit exceeded. Please upgrade your subscription or contact support@apify.com')
+[2025-12-19T09:22:43.800699+00:00] CYCLE ERROR: ApifyApiError('Monthly usage hard limit exceeded')
+[2025-12-19T09:42:43.967150+00:00] CYCLE ERROR: ApifyApiError('Monthly usage hard limit exceeded')
+[2025-12-19T10:02:44.108782+00:00] CYCLE ERROR: ApifyApiError('Monthly usage hard limit exceeded')
+[2026-01-06T04:45:20.647112+00:00] CYCLE ERROR: ApifyApiError('Monthly usage hard limit exceeded')
+[2026-01-06T04:49:11.258887+00:00] CYCLE ERROR: ApifyApiError('Monthly usage hard limit exceeded')
+[2026-01-06T04:56:10.892637+00:00] ERROR processing post: JSONDecodeError('Expecting value: line 3 column 16 (char 41)') | post_uid=2180836652319777
+[2026-01-06T04:56:40.888917+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry '61573072354761' for key 'listings.idx_listings_fb_id'") | post_uid=33581325721480702
+[2026-01-06T04:57:06.250550+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry '61573072354761' for key 'listings.idx_listings_fb_id'") | post_uid=903817222132915
+[2026-01-06T04:57:12.467232+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid026nCqyYPkCPGYvLwamy67sxtHPp8CY7jvJqDKW572HTPaBqT8UPE1gEdT9' for key 'listings.idx_listings_fb_id'") | post_uid=903635595484411
+[2026-01-06T04:57:20.088957+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry '100074145037580' for key 'listings.idx_listings_fb_id'") | post_uid=903443078836996
+[2026-01-06T04:57:29.283728+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid0389i3kdJQnE5g5smoy3Dha2XEUkKjBh2cUA2a76D99nNNo7d6WQUDWKLJZ' for key 'listings.idx_listings_fb_id'") | post_uid=903114852203152
+[2026-01-06T04:57:32.232131+00:00] CYCLE ERROR: NameError("name 'TEST_EMAILS' is not defined")
+[2026-01-06T05:08:04.991791+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid026nCqyYPkCPGYvLwamy67sxtHPp8CY7jvJqDKW572HTPaBqT8UPE1gEdT9' for key 'listings.idx_listings_fb_id'") | post_uid=2180645255672250
+[2026-01-06T05:08:13.787776+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid02WErSuLziv2F5bZo4izZtuzGqrrMj37K69MGLUhKvTMcDRERSEw11Tp4zU' for key 'listings.idx_listings_fb_id'") | post_uid=33576728798607061
+[2026-01-06T05:08:19.131329+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry '61573072354761' for key 'listings.idx_listings_fb_id'") | post_uid=903817222132915
+[2026-01-06T05:20:25.377523+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry '1981142452804470' for key 'listings.idx_listings_fb_id'") | post_uid=2180581269011982
+[2026-01-06T05:20:32.417623+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry '61573072354761' for key 'listings.idx_listings_fb_id'") | post_uid=33581322268147714
+[2026-01-06T05:20:37.604526+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry '61573072354761' for key 'listings.idx_listings_fb_id'") | post_uid=33581325721480702
+[2026-01-06T05:20:45.312119+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid02kpMk1dnzC6oPhoWSv6kJhorXfT7Xu7AjEmVtPMrQZqZqN6cf2httKMQt9' for key 'listings.idx_listings_fb_id'") | post_uid=33524690803810861
+[2026-01-06T05:20:50.258336+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid0389i3kdJQnE5g5smoy3Dha2XEUkKjBh2cUA2a76D99nNNo7d6WQUDWKLJZ' for key 'listings.idx_listings_fb_id'") | post_uid=33568928726053735
+[2026-01-06T05:20:55.804663+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid0u9waYGfCScpLdMgrSQ2n7y62swuh9a7xCeTQwBzgHpe2Uj8WuEPW19vB9v' for key 'listings.idx_listings_fb_id'") | post_uid=33557424683870806
+[2026-01-06T05:21:01.499735+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid0J25dyFfZEGj2nd9ds4cgKJ32nyqQQmpMa9ixEfAy4JfW73UAdQzrBeywaj' for key 'listings.idx_listings_fb_id'") | post_uid=33560227100257231
+[2026-01-06T05:21:04.933441+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid02WDS6viBer1Pary2BEDwuC3ea4XBjie2NjoVtbtfgpH2gf59fLfkitsbYb' for key 'listings.idx_listings_fb_id'") | post_uid=33560889246857683
+[2026-01-06T05:21:09.492621+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid02SirBpm9iigAMZTac4dkZyGWKZLnxYqQFwNNxFzJqkBKoQW4cte2nVUWe7' for key 'listings.idx_listings_fb_id'") | post_uid=33561544550125486
+[2026-01-06T05:21:12.845276+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid0neBbz1PfNhrGpgDzNqyJ7V1ZGGmvnCx7EaJA9qQthABxCVf1Gm5WEQE83h' for key 'listings.idx_listings_fb_id'") | post_uid=903686568812647
+[2026-01-06T05:21:15.036198+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid026nCqyYPkCPGYvLwamy67sxtHPp8CY7jvJqDKW572HTPaBqT8UPE1gEdT9' for key 'listings.idx_listings_fb_id'") | post_uid=903635595484411
+[2026-01-06T05:21:17.030001+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid0E7oEEZVdV55NzAL3FHFFEd1ua8dZwvd4VRzZG1ZLLiUYFvcXMU6ADr5aHw' for key 'listings.idx_listings_fb_id'") | post_uid=903619008819403
+[2026-01-06T05:21:21.000274+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid029YCRnT5aFwDFXhRa5UhZHLwheC7rDaeU4GiJxYF8gD9EynssEgw6xaYCm' for key 'listings.idx_listings_fb_id'") | post_uid=903518738829430
+[2026-01-06T05:21:23.674847+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry '100074145037580' for key 'listings.idx_listings_fb_id'") | post_uid=903443078836996
+[2026-01-06T05:21:29.099859+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid02AJY5mVryLYf48DLokkt5St5kaiheyU7HYCPadYPX2qa6ZZ3z6m9DrLBMr' for key 'listings.idx_listings_fb_id'") | post_uid=903064692208168
+[2026-01-06T05:21:32.796931+00:00] ERROR processing post: IntegrityError(1062, "Duplicate entry 'pfbid0389i3kdJQnE5g5smoy3Dha2XEUkKjBh2cUA2a76D99nNNo7d6WQUDWKLJZ' for key 'listings.idx_listings_fb_id'") | post_uid=903114852203152
